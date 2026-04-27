@@ -1,0 +1,37 @@
+# Build artifacts
+sim
+sim.exe
+sim_bp.exe
+*.o
+*.obj
+*.out
+*.exe
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+
+# Trace files
+*_trace.txt
+val_trace_*
+trace.txt
+streams_trace.txt
+
+# Backup / working copies
+*copy*.cpp
+*copy*.h
+*working*.cpp
+*.bak
+
+# Experimental results
+results/
+*.csv
+
+# OS junk
+.DS_Store
+Thumbs.db
